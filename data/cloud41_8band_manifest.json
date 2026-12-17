@@ -1,0 +1,66 @@
+[
+  {
+    "filter": "NIR_J",
+    "instrument": "NISP",
+    "tile_index": 102033800,
+    "zero_point": 30.1,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-NIR-J_TILE102033800-C88F4F_20250812T133228.818824Z_00.00.fits",
+    "file": "cloud41_8band/c41_NIR_J.fits.fz"
+  },
+  {
+    "filter": "VIS",
+    "instrument": "VIS",
+    "tile_index": 102033800,
+    "zero_point": 24.5,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-VIS_TILE102033800-FFDDEA_20250812T142043.143390Z_00.00.fits",
+    "file": "cloud41_8band/c41_VIS.fits.fz"
+  },
+  {
+    "filter": "DECAM_r",
+    "instrument": "DECAM",
+    "tile_index": 102033800,
+    "zero_point": 30.0,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-DES-R_TILE102033800-352304_20250812T132206.201764Z_00.00.fits",
+    "file": "cloud41_8band/c41_DECAM_r.fits.fz"
+  },
+  {
+    "filter": "NIR_H",
+    "instrument": "NISP",
+    "tile_index": 102033800,
+    "zero_point": 30.0,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-NIR-H_TILE102033800-E36EB4_20250812T133350.583817Z_00.00.fits",
+    "file": "cloud41_8band/c41_NIR_H.fits.fz"
+  },
+  {
+    "filter": "DECAM_g",
+    "instrument": "DECAM",
+    "tile_index": 102033800,
+    "zero_point": 30.0,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-DES-G_TILE102033800-AD1DA7_20250812T132142.141336Z_00.00.fits",
+    "file": "cloud41_8band/c41_DECAM_g.fits.fz"
+  },
+  {
+    "filter": "DECAM_i",
+    "instrument": "DECAM",
+    "tile_index": 102033800,
+    "zero_point": 30.0,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-DES-I_TILE102033800-F5425C_20250812T132103.928238Z_00.00.fits",
+    "file": "cloud41_8band/c41_DECAM_i.fits.fz"
+  },
+  {
+    "filter": "NIR_Y",
+    "instrument": "NISP",
+    "tile_index": 102033800,
+    "zero_point": 29.8,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-NIR-Y_TILE102033800-17AFDE_20250812T133248.580898Z_00.00.fits",
+    "file": "cloud41_8band/c41_NIR_Y.fits.fz"
+  },
+  {
+    "filter": "DECAM_z",
+    "instrument": "DECAM",
+    "tile_index": 102033800,
+    "zero_point": 30.0,
+    "source_file": "EUC_MER_BGSUB-MOSAIC-DES-Z_TILE102033800-FF1BB5_20250812T132204.224185Z_00.00.fits",
+    "file": "cloud41_8band/c41_DECAM_z.fits.fz"
+  }
+]

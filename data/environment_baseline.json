@@ -1,0 +1,18 @@
+{
+  "python_version": "3.12.0",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.18.0",
+    "pandas": "3.1.2",
+    "astropy": "8.0.3",
+    "matplotlib": "3.10.8",
+    "pillow": "12.0.0"
+  },
+  "determinism_env": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "PYTHONHASHSEED": "0"
+  }
+}

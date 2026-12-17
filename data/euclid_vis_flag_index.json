@@ -1,0 +1,538 @@
+{
+  "n_clouds": 41,
+  "clouds": [
+    {
+      "cloud_id": 1,
+      "tile_index": 102036155,
+      "x0": 7494,
+      "y0": 1926,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102036155/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102036155-A9BF77_20250731T095541.279367Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c01_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 2,
+      "tile_index": 102034971,
+      "x0": 18761,
+      "y0": 3911,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034971/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034971-A8BADF_20250802T015036.299233Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c02_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 5,
+      "tile_index": 102034968,
+      "x0": 6857,
+      "y0": 9756,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102034968/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034968-6AC449_20250812T221522.576100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c05_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 6,
+      "tile_index": 102035563,
+      "x0": 13242,
+      "y0": 734,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102035563/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102035563-9EBD36_20250811T091744.534644Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c06_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 7,
+      "tile_index": 102034972,
+      "x0": 2866,
+      "y0": 19433,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102034972/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034972-69F621_20250803T110934.136370Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c07_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 8,
+      "tile_index": 102034972,
+      "x0": 1034,
+      "y0": 17638,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034972/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034972-69F621_20250803T110934.136370Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c08_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 10,
+      "tile_index": 102034385,
+      "x0": 1491,
+      "y0": 16625,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034385/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034385-AB74D2_20250726T100250.587564Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c10_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 11,
+      "tile_index": 102034386,
+      "x0": 16792,
+      "y0": 5756,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034386/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034386-552B5C_20250809T021154.040177Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c11_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 12,
+      "tile_index": 102033802,
+      "x0": 2579,
+      "y0": 11075,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033802/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033802-D212B6_20250817T025857.921207Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c12_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 13,
+      "tile_index": 102034386,
+      "x0": 9691,
+      "y0": 8187,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102034386/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034386-552B5C_20250809T021154.040177Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c13_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 14,
+      "tile_index": 102033803,
+      "x0": 15763,
+      "y0": 13508,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102033803/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033803-27BA19_20250806T145719.609868Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c14_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 15,
+      "tile_index": 102033803,
+      "x0": 15601,
+      "y0": 11088,
+      "shape": [
+        627,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033803/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033803-27BA19_20250806T145719.609868Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c15_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 16,
+      "tile_index": 102034386,
+      "x0": 3688,
+      "y0": 921,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102034386/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034386-552B5C_20250809T021154.040177Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c16_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 17,
+      "tile_index": 102033803,
+      "x0": 12187,
+      "y0": 11984,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033803/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033803-27BA19_20250806T145719.609868Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c17_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 18,
+      "tile_index": 102034386,
+      "x0": 1117,
+      "y0": 2714,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034386/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034386-552B5C_20250809T021154.040177Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c18_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 19,
+      "tile_index": 102034386,
+      "x0": 836,
+      "y0": 3483,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034386/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034386-552B5C_20250809T021154.040177Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c19_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 20,
+      "tile_index": 102033803,
+      "x0": 10549,
+      "y0": 17956,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102033803/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033803-27BA19_20250806T145719.609868Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c20_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 21,
+      "tile_index": 102034383,
+      "x0": 4884,
+      "y0": 2613,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c21_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 22,
+      "tile_index": 102034383,
+      "x0": 4298,
+      "y0": 5042,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c22_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 23,
+      "tile_index": 102034383,
+      "x0": 4185,
+      "y0": 7022,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c23_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 24,
+      "tile_index": 102033800,
+      "x0": 13187,
+      "y0": 18064,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c24_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 25,
+      "tile_index": 102034383,
+      "x0": 3151,
+      "y0": 8570,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c25_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 26,
+      "tile_index": 102033800,
+      "x0": 12600,
+      "y0": 11885,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c26_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 27,
+      "tile_index": 102034383,
+      "x0": 2800,
+      "y0": 3189,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c27_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 28,
+      "tile_index": 102033220,
+      "x0": 3833,
+      "y0": 16781,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102033220/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033220-BA1536_20250807T145918.935715Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c28_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 29,
+      "tile_index": 102034383,
+      "x0": 1670,
+      "y0": 8886,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c29_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 30,
+      "tile_index": 102034383,
+      "x0": 1280,
+      "y0": 975,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c30_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 31,
+      "tile_index": 102033220,
+      "x0": 2503,
+      "y0": 15378,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102033220/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033220-BA1536_20250807T145918.935715Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c31_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 32,
+      "tile_index": 102034383,
+      "x0": 641,
+      "y0": 8173,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034383/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034383-2C9030_20250730T213140.938100Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c32_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 33,
+      "tile_index": 102033800,
+      "x0": 9559,
+      "y0": 13687,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c33_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 34,
+      "tile_index": 102034384,
+      "x0": 17492,
+      "y0": 4634,
+      "shape": [
+        627,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034384/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034384-BCF5AF_20250726T230221.819614Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c34_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 35,
+      "tile_index": 102033800,
+      "x0": 8846,
+      "y0": 12017,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c35_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 36,
+      "tile_index": 102034384,
+      "x0": 16528,
+      "y0": 1957,
+      "shape": [
+        626,
+        627
+      ],
+      "flag_s3_key": "dr1/MER/102034384/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102034384-BCF5AF_20250726T230221.819614Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c36_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 37,
+      "tile_index": 102033800,
+      "x0": 8365,
+      "y0": 8407,
+      "shape": [
+        625,
+        625
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c37_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 38,
+      "tile_index": 102033800,
+      "x0": 7871,
+      "y0": 6746,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c38_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 39,
+      "tile_index": 102033800,
+      "x0": 7304,
+      "y0": 7766,
+      "shape": [
+        625,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c39_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 40,
+      "tile_index": 102033800,
+      "x0": 7060,
+      "y0": 11136,
+      "shape": [
+        625,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c40_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 41,
+      "tile_index": 102033800,
+      "x0": 7112,
+      "y0": 6436,
+      "shape": [
+        625,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c41_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 6937
+    },
+    {
+      "cloud_id": 42,
+      "tile_index": 102033800,
+      "x0": 5884,
+      "y0": 16174,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c42_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 43,
+      "tile_index": 102033800,
+      "x0": 5383,
+      "y0": 2314,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033800/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033800-D7B0D3_20250812T132102.230841Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c43_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    },
+    {
+      "cloud_id": 44,
+      "tile_index": 102033801,
+      "x0": 14898,
+      "y0": 7100,
+      "shape": [
+        626,
+        626
+      ],
+      "flag_s3_key": "dr1/MER/102033801/VIS/EUC_MER_MOSAIC-VIS-FLAG_TILE102033801-B77336_20250808T063427.148874Z_00.00.fits",
+      "flag_file": "euclid_vis_flag/mfs_c44_vis_flag.fits.gz",
+      "n_ghost_bit5_10as": 0
+    }
+  ]
+}
